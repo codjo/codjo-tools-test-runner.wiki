@@ -1,7 +1,6 @@
-{excerpt}Plugin IntelliJ permettant d'exécuter des test release depuis IntelliJ.{excerpt}
+IntelliJ plugin allowing to execute release tests (integration tests).
 
-Le jar est présent dans votre profile utilisateur dans le répertoire : ```.IntelliJIdeaXX\config\plugins```.
+The jar has to be in your user profile, in ```.IntelliJIdeaXX\config\plugins``` directory.
 
 ## Changelog
 
-{blog-posts:labels=codjo-test-runner|content=titles|}
